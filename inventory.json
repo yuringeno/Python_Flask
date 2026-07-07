@@ -1,0 +1,22 @@
+[
+  {
+    "status": 1,
+    "product": {
+      "product_name": "Organic Almond Milk",
+      "brands": "Silk",
+      "ingredients_text": "Filtered water, almonds, cane sugar, natural flavors",
+      "category": "Beverages",
+      "barcode": "123456789012"
+    }
+  },
+  {
+    "status": 1,
+    "product": {
+      "product_name": "Dark Chocolate Bar",
+      "brands": "Lindt",
+      "ingredients_text": "Cocoa mass, sugar, cocoa butter, milk, soy lecithin",
+      "category": "Snacks",
+      "barcode": "987654321098"
+    }
+  }
+]
