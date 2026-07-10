@@ -59,6 +59,11 @@ def get_item_by_id(item_id):
     return None
 
 
+@app.get("/health")
+def health_check():
+    return jsonify({"status": "ok"})
+
+
 @app.get("/inventory")
 def get_inventory():
     return jsonify(app.config["STORE"])
@@ -98,6 +103,11 @@ def update_item(item_id):
     for key in ["name", "quantity", "price"]:
         if key in payload:
             item[key] = payload[key]
+
+    if "name" in payload:
+        item["external_details"] = enrich_item({"name": payload["name"]})
+    elif "barcode" in payload:
+        item["external_details"] = enrich_item({"barcode": payload["barcode"]})
 
     return jsonify(item)
 
